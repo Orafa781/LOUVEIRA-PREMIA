@@ -1,0 +1,8 @@
+{
+  "name": "Premia Louveira",
+  "description": "Aplicativo oficial do programa de fidelidade e sorteios do comércio de Louveira, SP. Cadastre suas notas fiscais, acumule pontos e concorra a prêmios incríveis.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
